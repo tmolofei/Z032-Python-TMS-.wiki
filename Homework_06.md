@@ -26,4 +26,3 @@ print(combine_dicts(dict_1, dict_2)
 6. Создайте функцию которая работает так же как str.split() метод (естественно, без использования str.split())
 
 7. Создать функцию для нахождения двойного факториала
-[https://ru.wikipedia.org/wiki/Факториал#Двойной_факториал](https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%BA%D1%82%D0%BE%D1%80%D0%B8%D0%B0%D0%BB#%D0%94%D0%B2%D0%BE%D0%B9%D0%BD%D0%BE%D0%B9_%D1%84%D0%B0%D0%BA%D1%82%D0%BE%D1%80%D0%B8%D0%B0%D0%BB)
